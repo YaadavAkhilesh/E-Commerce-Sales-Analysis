@@ -1,10 +1,5 @@
 # 📊 E-Commerce Sales & Customer Analysis
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![Pandas](https://img.shields.io/badge/Pandas-1.3+-green.svg)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3.4+-orange.svg)
-![Status](https://img.shields.io/badge/Status-Complete-success.svg)
-
 ## 📌 Project Overview
 
 This project analyzes e-commerce sales trends, customer behavior, and delivery performance to identify revenue drivers and operational bottlenecks. The analysis provides actionable insights for improving business operations, customer retention, and logistics efficiency.
